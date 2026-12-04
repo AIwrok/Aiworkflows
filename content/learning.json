@@ -1,10 +1,35 @@
 {
   "meta": {
     "title": "AI Workflows Daily Learning",
-    "updatedAt": "2026-12-03T03:19:38+05:30",
+    "updatedAt": "2026-12-04T06:48:16+05:30",
     "refreshNote": "One precise lesson every morning — 2 min read."
   },
   "items": [
+    {
+      "id": "daily-2026-12-04-learning",
+      "title": "Today: Dashboard rule of 4",
+      "summary": "Owners need four numbers daily, not forty charts.",
+      "type": "Daily Tip",
+      "format": "Micro-lesson",
+      "level": "Beginner",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T06:48:15+05:30",
+      "readMinutes": 2,
+      "topics": [
+        "Daily",
+        "Action"
+      ],
+      "steps": [
+        "Today's leads/orders",
+        "Pending tasks",
+        "Response time",
+        "Repeat customers"
+      ],
+      "proof": "Published 6 AM IST on ai-workflows.cloud/learn/hub.html",
+      "source": "AI Workflows Learning",
+      "sourceUrl": "https://ai-workflows.cloud/learn/hub.html#learning",
+      "body": "Do this today: list the 4 metrics your client checks every morning."
+    },
     {
       "id": "daily-2026-12-03-learning",
       "title": "Today: Proof on every claim",
@@ -946,30 +971,6 @@
       "source": "AI Workflows Learning",
       "sourceUrl": "https://ai-workflows.cloud/learn/hub.html#learning",
       "body": "Do this today: remove one extra button from your homepage."
-    },
-    {
-      "id": "daily-2026-10-24-learning",
-      "title": "Today: SEO one URL per topic",
-      "summary": "One focused article beats ten thin pages.",
-      "type": "Daily Tip",
-      "format": "Micro-lesson",
-      "level": "Beginner",
-      "date": "2026-10-24",
-      "publishedAt": "2026-10-24T10:21:36+05:30",
-      "readMinutes": 2,
-      "topics": [
-        "Daily",
-        "Action"
-      ],
-      "steps": [
-        "One H1 per page",
-        "Internal link to hub",
-        "Update sitemap weekly"
-      ],
-      "proof": "Published 6 AM IST on ai-workflows.cloud/learn/hub.html",
-      "source": "AI Workflows Learning",
-      "sourceUrl": "https://ai-workflows.cloud/learn/hub.html#learning",
-      "body": "Do this today: pick one keyword and one URL for this week."
     }
   ]
 }
