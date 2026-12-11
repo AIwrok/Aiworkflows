@@ -1,10 +1,27 @@
 {
   "meta": {
     "title": "AI Workflows Market Pulse",
-    "updatedAt": "2026-12-10T20:11:06+05:30",
+    "updatedAt": "2026-12-11T21:01:14+05:30",
     "refreshNote": "Daily trend scan — what's hot, cooling, and stable."
   },
   "items": [
+    {
+      "id": "daily-2026-12-11-analytics",
+      "title": "Market Pulse: Vertical SaaS landing",
+      "summary": "Niche waitlist + daily content hubs attract repeat visits.",
+      "trend": "rising",
+      "signal": "SEO traffic",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T21:01:13+05:30",
+      "tags": [
+        "Daily",
+        "Market"
+      ],
+      "proof": "Rising: WhatsApp automation, Owner dashboards, Vertical SaaS landing · Cooling: Static brochure sites, AI agent chat only",
+      "source": "AI Workflows Analytics",
+      "sourceUrl": "https://ai-workflows.cloud/learn/hub.html#analytics",
+      "body": "Trending up: WhatsApp automation, Owner dashboards, Vertical SaaS landing. Cooling: Static brochure sites, AI agent chat only. Stable niches still pay when tied to real workflows."
+    },
     {
       "id": "daily-2026-12-10-analytics",
       "title": "Market Pulse: Document OCR forms",
@@ -659,23 +676,6 @@
       "signal": "Low ROI",
       "date": "2026-11-01",
       "publishedAt": "2026-11-01T12:03:05+05:30",
-      "tags": [
-        "Daily",
-        "Market"
-      ],
-      "proof": "Rising: WhatsApp automation, Owner dashboards, Vertical SaaS landing · Cooling: Static brochure sites, AI agent chat only",
-      "source": "AI Workflows Analytics",
-      "sourceUrl": "https://ai-workflows.cloud/learn/hub.html#analytics",
-      "body": "Trending up: WhatsApp automation, Owner dashboards, Vertical SaaS landing. Cooling: Static brochure sites, AI agent chat only. Stable niches still pay when tied to real workflows."
-    },
-    {
-      "id": "daily-2026-10-31-analytics",
-      "title": "Market Pulse: WhatsApp automation",
-      "summary": "SMBs want orders + FAQs inside WhatsApp, not email.",
-      "trend": "rising",
-      "signal": "High demand",
-      "date": "2026-10-31",
-      "publishedAt": "2026-10-31T11:33:55+05:30",
       "tags": [
         "Daily",
         "Market"
