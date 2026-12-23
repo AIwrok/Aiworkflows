@@ -1,10 +1,27 @@
 {
   "meta": {
     "title": "AI Workflows Market Pulse",
-    "updatedAt": "2026-12-22T12:24:02+05:30",
+    "updatedAt": "2026-12-23T11:51:57+05:30",
     "refreshNote": "Daily trend scan — what's hot, cooling, and stable."
   },
   "items": [
+    {
+      "id": "daily-2026-12-23-analytics",
+      "title": "Market Pulse: Vertical SaaS landing",
+      "summary": "Niche waitlist + daily content hubs attract repeat visits.",
+      "trend": "rising",
+      "signal": "SEO traffic",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T11:51:53+05:30",
+      "tags": [
+        "Daily",
+        "Market"
+      ],
+      "proof": "Rising: WhatsApp automation, Owner dashboards, Vertical SaaS landing · Cooling: Static brochure sites, AI agent chat only",
+      "source": "AI Workflows Analytics",
+      "sourceUrl": "https://ai-workflows.cloud/learn/hub.html#analytics",
+      "body": "Trending up: WhatsApp automation, Owner dashboards, Vertical SaaS landing. Cooling: Static brochure sites, AI agent chat only. Stable niches still pay when tied to real workflows."
+    },
     {
       "id": "daily-2026-12-22-analytics",
       "title": "Market Pulse: Document OCR forms",
@@ -659,23 +676,6 @@
       "signal": "High demand",
       "date": "2026-11-12",
       "publishedAt": "2026-11-12T12:59:13+05:30",
-      "tags": [
-        "Daily",
-        "Market"
-      ],
-      "proof": "Rising: WhatsApp automation, Owner dashboards, Vertical SaaS landing · Cooling: Static brochure sites, AI agent chat only",
-      "source": "AI Workflows Analytics",
-      "sourceUrl": "https://ai-workflows.cloud/learn/hub.html#analytics",
-      "body": "Trending up: WhatsApp automation, Owner dashboards, Vertical SaaS landing. Cooling: Static brochure sites, AI agent chat only. Stable niches still pay when tied to real workflows."
-    },
-    {
-      "id": "daily-2026-11-11-analytics",
-      "title": "Market Pulse: Vertical SaaS landing",
-      "summary": "Niche waitlist + daily content hubs attract repeat visits.",
-      "trend": "rising",
-      "signal": "SEO traffic",
-      "date": "2026-11-11",
-      "publishedAt": "2026-11-11T12:23:37+05:30",
       "tags": [
         "Daily",
         "Market"
