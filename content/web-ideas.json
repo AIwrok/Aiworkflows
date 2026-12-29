@@ -1,10 +1,29 @@
 {
   "meta": {
     "title": "Daily Web & Product Ideas",
-    "updatedAt": "2026-12-28T12:39:00+05:30",
+    "updatedAt": "2026-12-29T13:00:49+05:30",
     "refreshNote": "One practical website or app idea every morning."
   },
   "items": [
+    {
+      "id": "daily-2026-12-29-idea",
+      "title": "Idea of the Day: Cyber cafe form AI",
+      "summary": "Scan ID → auto-fill forms → staff review.",
+      "ideaType": "Daily Idea",
+      "difficulty": "Medium",
+      "buildTime": "2–3 weeks",
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T13:00:46+05:30",
+      "tags": [
+        "AI",
+        "Forms",
+        "Today"
+      ],
+      "proof": "Buildable pattern — see live demos on ai-workflows.cloud/#showcase",
+      "source": "AI Workflows Ideas",
+      "sourceUrl": "https://ai-workflows.cloud/#showcase",
+      "body": "More customers per hour at cafés."
+    },
     {
       "id": "daily-2026-12-28-idea",
       "title": "Idea of the Day: Distributor OTP delivery",
@@ -752,25 +771,6 @@
       "source": "AI Workflows Ideas",
       "sourceUrl": "https://ai-workflows.cloud/#showcase",
       "body": "Shops upload products; customers browse prices before visiting."
-    },
-    {
-      "id": "daily-2026-11-17-idea",
-      "title": "Idea of the Day: Cyber cafe form AI",
-      "summary": "Scan ID → auto-fill forms → staff review.",
-      "ideaType": "Daily Idea",
-      "difficulty": "Medium",
-      "buildTime": "2–3 weeks",
-      "date": "2026-11-17",
-      "publishedAt": "2026-11-17T13:44:17+05:30",
-      "tags": [
-        "AI",
-        "Forms",
-        "Today"
-      ],
-      "proof": "Buildable pattern — see live demos on ai-workflows.cloud/#showcase",
-      "source": "AI Workflows Ideas",
-      "sourceUrl": "https://ai-workflows.cloud/#showcase",
-      "body": "More customers per hour at cafés."
     }
   ]
 }
