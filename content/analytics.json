@@ -1,10 +1,27 @@
 {
   "meta": {
     "title": "AI Workflows Market Pulse",
-    "updatedAt": "2026-12-30T12:27:26+05:30",
+    "updatedAt": "2026-12-31T12:29:41+05:30",
     "refreshNote": "Daily trend scan — what's hot, cooling, and stable."
   },
   "items": [
+    {
+      "id": "daily-2026-12-31-analytics",
+      "title": "Market Pulse: Static brochure sites",
+      "summary": "Design-only sites without leads tracking are harder to sell.",
+      "trend": "falling",
+      "signal": "Low ROI",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T12:29:41+05:30",
+      "tags": [
+        "Daily",
+        "Market"
+      ],
+      "proof": "Rising: WhatsApp automation, Owner dashboards, Vertical SaaS landing · Cooling: Static brochure sites, AI agent chat only",
+      "source": "AI Workflows Analytics",
+      "sourceUrl": "https://ai-workflows.cloud/learn/hub.html#analytics",
+      "body": "Trending up: WhatsApp automation, Owner dashboards, Vertical SaaS landing. Cooling: Static brochure sites, AI agent chat only. Stable niches still pay when tied to real workflows."
+    },
     {
       "id": "daily-2026-12-30-analytics",
       "title": "Market Pulse: WhatsApp automation",
@@ -659,23 +676,6 @@
       "signal": "Hype fatigue",
       "date": "2026-11-20",
       "publishedAt": "2026-11-20T13:04:39+05:30",
-      "tags": [
-        "Daily",
-        "Market"
-      ],
-      "proof": "Rising: WhatsApp automation, Owner dashboards, Vertical SaaS landing · Cooling: Static brochure sites, AI agent chat only",
-      "source": "AI Workflows Analytics",
-      "sourceUrl": "https://ai-workflows.cloud/learn/hub.html#analytics",
-      "body": "Trending up: WhatsApp automation, Owner dashboards, Vertical SaaS landing. Cooling: Static brochure sites, AI agent chat only. Stable niches still pay when tied to real workflows."
-    },
-    {
-      "id": "daily-2026-11-19-analytics",
-      "title": "Market Pulse: Static brochure sites",
-      "summary": "Design-only sites without leads tracking are harder to sell.",
-      "trend": "falling",
-      "signal": "Low ROI",
-      "date": "2026-11-19",
-      "publishedAt": "2026-11-19T13:13:22+05:30",
       "tags": [
         "Daily",
         "Market"
